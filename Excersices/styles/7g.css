@@ -1,0 +1,31 @@
+.pic {
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    vertical-align: middle;
+    margin-right: 3px;
+    object-fit: cover;
+
+}
+
+.Search {
+    border: none;
+    vertical-align: middle;
+    width: 300px;
+    font-size: 18px;
+}
+
+.tweet {
+    border-radius: 20px;
+    background-color: rgb(83, 165, 241);
+    color: white;
+    border: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: bold;
+    vertical-align: middle;
+    font-size: 16px;
+    cursor: pointer;
+}
